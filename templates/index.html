@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Score Predictor</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+    <h2>📘 Predict Student Score Based on Study Hours</h2>
+    <form action="/predict" method="post">
+        <label>Enter Study Hours:</label>
+        <input type="number" step="any" name="hours" required>
+        <button type="submit">Predict</button>
+    </form>
+    <h3 style="color:green;">{{ prediction_text }}</h3>
+</body>
+</html>
